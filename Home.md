@@ -20,5 +20,5 @@
 
 `2019-10-31`Q&A 정보들을 불러올 수 있는 테이블
 ### AAR
-![20191010AAR](https://user-images.githubusercontent.com/49258411/66533132-cb28c780-eb4c-11e9-9f28-6d318ae09371.jpg)
+![image](https://user-images.githubusercontent.com/49258411/68782862-65fd5000-067d-11ea-9709-7d374583bd26.png)
 
